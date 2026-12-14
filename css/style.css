@@ -418,36 +418,15 @@ button, input, select, textarea { font: inherit; color: inherit; }
   white-space: pre-wrap;
 }
 
-/* Payment rails */
-.rails-tabs { display: flex; flex-wrap: wrap; gap: var(--s1); margin-bottom: var(--s3); }
-.rails-tabs button {
-  border: 1px solid var(--line-paper); background: transparent;
-  padding: var(--s2) var(--s3); border-radius: var(--r-control); cursor: pointer;
+/* NSK AI: how I work */
+.practice { grid-area: d; border-top: 2px solid var(--on-paper); }
+.practice li {
+  display: grid; grid-template-columns: 3rem 1fr; column-gap: var(--s4);
+  padding: var(--s5) 0; border-bottom: 1px solid var(--line-paper);
 }
-.rails-tabs button[aria-selected="true"] { background: var(--on-paper); color: var(--paper); border-color: var(--on-paper); }
-.yaml {
-  margin: 0; padding: var(--s4);
-  background: var(--ink); color: #d9d4ca;
-  border-radius: var(--r-control);
-  font-size: 12px; line-height: 1.6; overflow-x: auto;
-}
-.yaml .k { color: #9fb7e8; }
-.yaml .v { color: var(--accent); }
-.rails-steps { margin-top: var(--s4); display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--s2); counter-reset: step; }
-.rails-steps li {
-  position: relative;
-  padding: var(--s3) var(--s2) var(--s2);
-  border-top: 3px solid var(--line-paper);
-  font-size: var(--t-sm); line-height: 1.3;
-  color: var(--on-paper-2);
-  transition: border-color var(--d-mid), color var(--d-mid);
-}
-.rails-steps li small { display: block; font-family: var(--f-mono); font-size: 11px; margin-top: 2px; }
-.rails-steps li.is-active { border-color: var(--on-paper); color: var(--on-paper); }
-.rails-steps li.is-pass { border-color: #4f7a2a; color: var(--on-paper); }
-.rails-steps li.is-fail { border-color: #b2432a; color: #8c2f1b; }
-.rails-steps li.is-skip { opacity: .4; }
-.rails-result { margin: 0; }
+.practice__n { grid-row: span 2; padding-top: 8px; color: var(--plum); font-weight: 500; }
+.practice h3 { font-family: var(--f-serif); font-weight: 400; font-size: clamp(1.6rem, 2.4vw, 2.1rem); line-height: 1.1; margin-bottom: var(--s2); }
+.practice p { color: #39363e; max-width: 52ch; }
 
 /* Self-healing lighting */
 .rail { position: relative; height: 210px; }
@@ -642,7 +621,6 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .also__list { grid-template-columns: 1fr; }
   .hire__grid { grid-template-columns: 1fr; }
   .hire__item, .hire__item:nth-child(even) { padding: var(--s5) 0; border-right: 0 !important; }
-  .rails-steps { grid-template-columns: repeat(2, 1fr); }
   .hk { grid-template-columns: 1fr; }
   .hk__arrow { text-align: center; }
   .ledger th { width: auto; }

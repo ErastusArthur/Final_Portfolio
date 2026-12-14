@@ -53,8 +53,8 @@
 
         <ol class="cover__lines cover__lines--right" data-depth="8">
           <li><a href="#smartguard"><span class="mono">p.04</span> An ESP32 that watches a neighbourhood</a></li>
-          <li><a href="#rails"><span class="mono">p.06</span> 55 ways to test a payment rail</a></li>
           <li><a href="#lighting"><span class="mono">p.08</span> A lamp that repairs itself</a></li>
+          <li><a href="#hunuko"><span class="mono">p.09</span> Lectures you can watch</a></li>
           <li><a href="#field"><span class="mono">p.12</span> Robotics, taught in sign language</a></li>
         </ol>
 
@@ -80,10 +80,10 @@
         <ol class="toc">
           <li><a href="#letter"><span class="toc__n mono">03</span><span class="toc__t">Editor’s letter</span><span class="toc__d">Who I am and what I’m working towards</span></a></li>
           <li><a href="#smartguard"><span class="toc__n mono">04</span><span class="toc__t">West Legon Smart-Guard</span><span class="toc__d">IoT community alert system on an ESP32</span></a></li>
-          <li><a href="#rails"><span class="toc__n mono">06</span><span class="toc__t">Payment Rail Simulator</span><span class="toc__d">Backend work at NSK AI on the Zerra team</span></a></li>
+          <li><a href="#nsk"><span class="toc__n mono">06</span><span class="toc__t">On the team at NSK AI</span><span class="toc__d">Software developer, backend</span></a></li>
           <li><a href="#lighting"><span class="toc__n mono">08</span><span class="toc__t">Self-Healing Lighting</span><span class="toc__d">Fault-detecting LED array, in design</span></a></li>
           <li><a href="#hunuko"><span class="toc__n mono">09</span><span class="toc__t">Hunuko</span><span class="toc__d">Lecture material turned into animated explanations</span></a></li>
-          <li><a href="#also"><span class="toc__n mono">10</span><span class="toc__t">Also in this issue</span><span class="toc__d">Client sites, PCBs, kiosks, Space Apps</span></a></li>
+          <li><a href="#also"><span class="toc__n mono">10</span><span class="toc__t">Also in this issue</span><span class="toc__d">Client sites, PCBs, Space Apps, Python tools</span></a></li>
           <li><a href="#credits"><span class="toc__n mono">11</span><span class="toc__t">Credits</span><span class="toc__d">Experience, education, toolkit</span></a></li>
           <li><a href="#field"><span class="toc__n mono">12</span><span class="toc__t">Field notes</span><span class="toc__d">Teaching, outreach and leadership</span></a></li>
           <li><a href="#hire"><span class="toc__n mono">14</span><span class="toc__t">Work with me</span><span class="toc__d">What I can build for you</span></a></li>
@@ -104,7 +104,7 @@
           <p class="folio mono">p.03 — Editor’s letter</p>
           <h2 id="letter-title" class="serif-head">I like things you can <em>plug in</em>.</h2>
           <p class="dropcap">I’m Erastus Kobina Annan Arthur, a Computer Engineering student at Kwame Nkrumah University of Science and Technology in Kumasi, now in my third year with first-class standing. When school is out, I’m home in Accra.</p>
-          <p>Most of my work sits between a circuit and a screen: a sensor on a gate, the ESP32 reading it, and the message that reaches someone’s phone. I’m most at home in embedded systems, robotics and IoT, and I write the backend and web code those devices need. I’m a software developer at NSK AI, where I work on the Zerra team building learning tools for African students.</p>
+          <p>Most of my work sits between a circuit and a screen: a sensor on a gate, the ESP32 reading it, and the message that reaches someone’s phone. I’m most at home in embedded systems, robotics and IoT, and I write the backend and web code those devices need. Since August 2026 I’ve been a software developer at NSK AI, on the Zerra team.</p>
           <p>Outside engineering I draw in pencil, design in Figma, write poetry, and write and record gospel music. That’s why this site looks more like a magazine than a résumé.</p>
           <p class="sign">— Erastus</p>
 
@@ -174,38 +174,46 @@
         </div>
       </article>
 
-      <!-- Feature 2: Payment rails -->
-      <article class="feature feature--paper paper" id="rails" aria-labelledby="rails-title">
+      <!-- Feature 2: NSK AI -->
+      <article class="feature feature--paper paper" id="nsk" aria-labelledby="nsk-title">
         <div class="wrap feature__grid feature__grid--flip">
           <header class="feature__head">
-            <p class="folio mono">p.06 — Feature · Backend / Fintech</p>
-            <h2 id="rails-title" class="display display--feature">55 ways<br>to test a<br>payment rail</h2>
-            <p class="feature__dek"><em>Software Developer, NSK AI (Zerra) · Aug 2026 – present</em></p>
+            <p class="folio mono">p.06 — Feature · Backend engineering</p>
+            <h2 id="nsk-title" class="display display--feature">On the<br>team at<br>NSK AI</h2>
+            <p class="feature__dek"><em>Software Developer, NSK AI (Zerra) · Aug 2026 – present · Remote</em></p>
           </header>
           <div class="feature__text">
-            <p>I joined the Zerra developers team as one of five mentees picked from NSK AI’s <em>The Build</em> hackathon. My first big piece was the Track D Payment Rail Simulator, an engine that plays a transaction through every step and checks it behaves the way the rules say it should before anything reaches staging.</p>
-            <p>I wrote and validated 55 YAML test scenarios covering successes, failures and reversals, plus compliance documentation against Nigeria’s CBN rules and its NDPR/NDPA data-protection laws. Around that I manage schema changes with Alembic migrations, and I standardised local setups on Docker and Supabase so they behave the same on every teammate’s machine.</p>
+            <p>I joined NSK AI’s Zerra developers team as one of five mentees selected from <em>The Build</em> hackathon. I work on the backend in Python and FastAPI, shipping code that other developers build on and that goes through review before it merges.</p>
+            <p>The work is private, so here is how I work rather than what we’re building.</p>
             <ul class="specs mono">
-              <li>Python · FastAPI · Alembic · PostgreSQL</li>
-              <li>Docker · Supabase · YAML scenario suites</li>
-              <li>CBN · NDPR · NDPA documentation</li>
+              <li>Python · FastAPI · PostgreSQL · Alembic</li>
+              <li>Docker · Supabase · Git &amp; GitHub</li>
+              <li>Pull requests · code review · issue tracking</li>
             </ul>
           </div>
 
-          <figure class="demo demo--rails" aria-labelledby="rails-cap">
-            <div class="rails-tabs" role="tablist" aria-label="Example scenarios">
-              <button role="tab" aria-selected="true" data-scn="ok" class="mono">transfer_success.yaml</button>
-              <button role="tab" aria-selected="false" data-scn="funds" class="mono">insufficient_funds.yaml</button>
-              <button role="tab" aria-selected="false" data-scn="timeout" class="mono">switch_timeout.yaml</button>
-            </div>
-            <pre class="yaml mono" id="rails-yaml"></pre>
-            <ol class="rails-steps" id="rails-steps"></ol>
-            <div class="demo__controls">
-              <button class="btn btn--ink" id="rails-run" type="button">Run scenario</button>
-              <p class="rails-result mono" id="rails-result" aria-live="polite">Pick a scenario and run it.</p>
-            </div>
-            <figcaption id="rails-cap" class="mono cap">Example scenarios written for this page to show the format. The real suites are private.</figcaption>
-          </figure>
+          <ol class="practice" aria-label="How I work on the team">
+            <li>
+              <span class="practice__n mono">01</span>
+              <h3>Tested before it ships</h3>
+              <p>I write test suites and simulation tools that run each flow end to end, so problems show up in development rather than in staging.</p>
+            </li>
+            <li>
+              <span class="practice__n mono">02</span>
+              <h3>Schema changes without surprises</h3>
+              <p>Database changes go through versioned Alembic migrations, so every environment stays in step and no data is lost along the way.</p>
+            </li>
+            <li>
+              <span class="practice__n mono">03</span>
+              <h3>Same setup on every machine</h3>
+              <p>I containerised our local development with Docker and Supabase, so a new teammate gets a working environment without the setup drift between operating systems.</p>
+            </li>
+            <li>
+              <span class="practice__n mono">04</span>
+              <h3>Reviewed, documented, tracked</h3>
+              <p>Work goes through pull requests and reviewer feedback, with follow-ups opened as issues and documentation written alongside the code.</p>
+            </li>
+          </ol>
         </div>
       </article>
 
@@ -299,12 +307,12 @@
 
         <div class="also__lead">
           <figure class="also__shot">
-            <img src="images/arthurco_site.png" width="1350" height="778" loading="lazy" alt="Arthurco Builders homepage: dark page, heading reads Find Your Perfect Home With Us">
+            <img src="images/arthurco-site.webp" width="1885" height="708" loading="lazy" alt="Arthurco Builders homepage: a furnished living room behind the heading Premium Luxury Apartments Tailored For Your Absolute Comfort, with Book Your Stay and Explore Properties buttons">
           </figure>
           <div>
             <p class="mono also__meta">Client work · Mar 2026 – present</p>
             <h3 class="serif-head serif-head--sm">Arthurco Builders</h3>
-            <p>A property website for a Ghanaian builder, which I designed and built alone. Visitors browse apartments and request quotes. The owner manages listings from an admin panel with full create, edit and delete, backed by Firebase Firestore, Auth and Storage.</p>
+            <p>A property website for a Ghanaian builder, which I designed and built alone. Guests browse the apartments and book a stay. The owner manages listings from an admin panel with full create, edit and delete, backed by Firebase Firestore, Auth and Storage.</p>
             <p class="mono also__stack">HTML · CSS · JavaScript · Firebase</p>
           </div>
         </div>
@@ -314,11 +322,6 @@
             <span class="mono also__meta">Oct 2026</span>
             <h3>Junior Astronaut Mission trainer</h3>
             <p>NASA Space Apps Challenge 2026. I was the team’s system architecture design engineer on a training experience for young space enthusiasts.</p>
-          </li>
-          <li>
-            <span class="mono also__meta">2026 · Design</span>
-            <h3>Offline hostel visitor kiosk</h3>
-            <p>An Android tablet locked in kiosk mode with a fingerprint scanner and QR/PIN checkout. It keeps working without internet and syncs when it’s back.</p>
           </li>
           <li>
             <span class="mono also__meta">Hardware</span>
@@ -447,7 +450,6 @@
           <p class="lede">Have a project, a role or a question? Write in.</p>
           <ul class="direct">
             <li><span class="mono">Email</span><a href="mailto:erastusarthur@gmail.com">erastusarthur@gmail.com</a></li>
-            <li><span class="mono">Phone</span><a href="tel:+233599773555">+233 59 977 3555</a></li>
             <li><span class="mono">GitHub</span><a href="https://github.com/ErastusArthur" target="_blank" rel="noopener">ErastusArthur ↗</a></li>
             <li><span class="mono">LinkedIn</span><a href="https://www.linkedin.com/in/erastus-arthur" target="_blank" rel="noopener">erastus-arthur ↗</a></li>
             <li><span class="mono">Instagram</span><a href="https://www.instagram.com/erastusarthur" target="_blank" rel="noopener">@erastusarthur ↗</a></li>

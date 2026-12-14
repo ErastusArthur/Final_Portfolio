@@ -125,63 +125,6 @@
     });
   })();
 
-  /* ---------- Payment rail scenarios ---------- */
-  (() => {
-    const yamlEl = $('#rails-yaml'); if (!yamlEl) return;
-    const stepsEl = $('#rails-steps'), runBtn = $('#rails-run'), result = $('#rails-result');
-    const tabs = $$('.rails-tabs [role="tab"]');
-    const STEPS = [['Initiate', 'payer debit request'], ['Validate', 'limits & balance'], ['Switch', 'route to payee bank'], ['Settle', 'credit & ledger']];
-    const SCN = {
-      ok: {
-        yaml: [['scenario', 'transfer_success'], ['amount', '2500.00 NGN'], ['payer.balance', '10000.00'], ['switch', 'responds_in_ms: 400'], ['expect', 'SETTLED'], ['expect.ledger', 'balanced']],
-        fail: null, msg: 'PASS · settled, ledger balanced'
-      },
-      funds: {
-        yaml: [['scenario', 'insufficient_funds'], ['amount', '25000.00 NGN'], ['payer.balance', '10000.00'], ['expect', 'REJECTED'], ['expect.code', 'INSUFFICIENT_FUNDS'], ['expect.debit', 'none']],
-        fail: 1, msg: 'PASS · rejected at validation, nothing debited'
-      },
-      timeout: {
-        yaml: [['scenario', 'switch_timeout'], ['amount', '2500.00 NGN'], ['switch', 'responds_in_ms: 30000'], ['timeout_ms', '15000'], ['expect', 'REVERSED'], ['expect.ledger', 'balanced']],
-        fail: 2, msg: 'PASS · timed out at switch, debit reversed'
-      }
-    };
-    let current = 'ok', running = false;
-
-    const esc = s => s.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
-    const render = () => {
-      const s = SCN[current];
-      yamlEl.innerHTML = s.yaml.map(([k, v]) => `<span class="k">${esc(k)}</span>: <span class="v">${esc(v)}</span>`).join('\n');
-      stepsEl.innerHTML = STEPS.map(([t, d]) => `<li>${t}<small>${d}</small></li>`).join('');
-      result.textContent = 'Ready. Press “Run scenario”.';
-    };
-    tabs.forEach(t => t.addEventListener('click', () => {
-      if (running) return;
-      tabs.forEach(x => x.setAttribute('aria-selected', x === t));
-      current = t.dataset.scn; render();
-    }));
-    runBtn.addEventListener('click', async () => {
-      if (running) return;
-      running = true; runBtn.disabled = true;
-      const s = SCN[current]; const li = $$('li', stepsEl);
-      li.forEach(x => (x.className = ''));
-      result.textContent = 'Running…';
-      for (let i = 0; i < li.length; i++) {
-        li[i].classList.add('is-active');
-        await wait(420);
-        li[i].classList.remove('is-active');
-        if (s.fail === i) {
-          li[i].classList.add('is-fail');
-          for (let j = i + 1; j < li.length; j++) li[j].classList.add('is-skip');
-          break;
-        }
-        li[i].classList.add('is-pass');
-      }
-      result.textContent = s.msg;
-      running = false; runBtn.disabled = false;
-    });
-    render();
-  })();
-
   /* ---------- Self-healing lighting ---------- */
   (() => {
     const leds = $('#leds'); if (!leds) return;
