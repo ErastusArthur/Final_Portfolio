@@ -2,695 +2,498 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Erastus Arthur | Computer Engineer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Erastus Arthur — Computer Engineer, Accra</title>
+  <meta name="description" content="Erastus Arthur is a computer engineering student at KNUST who builds embedded systems, IoT devices and the web software around them. Open to internships and freelance builds.">
+  <meta property="og:title" content="Erastus Arthur — Computer Engineer">
+  <meta property="og:description" content="Embedded systems, IoT and full-stack web, built in Ghana.">
+  <meta property="og:image" content="images/cover-erastus.webp">
+  <meta name="theme-color" content="#141317">
+  <script>document.documentElement.classList.add('js')</script>
 
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=JetBrains+Mono:wght@300;400;500&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet">
-
-  <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-  <!-- Stylesheet -->
+  <link rel="preload" href="fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/plex-sans-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <a class="skip" href="#contents">Skip to contents</a>
 
-  <!-- ==================== NAVIGATION ==================== -->
-  <nav class="navbar" id="navbar">
-    <div class="nav-container">
-      <a href="#home" class="nav-logo">
-        <span class="bracket">&lt;</span>EA<span class="bracket">/&gt;</span>
-      </a>
-      <ul class="nav-links" id="nav-links">
-        <li><a href="#home"       class="nav-link active">Home</a></li>
-        <li><a href="#about"      class="nav-link">About</a></li>
-        <li><a href="#skills"     class="nav-link">Skills</a></li>
-        <li><a href="#experience" class="nav-link">Experience</a></li>
-        <li><a href="#projects"   class="nav-link">Projects</a></li>
-        <li><a href="#education"  class="nav-link">Education</a></li>
-        <li><a href="#contact"    class="nav-link">Contact</a></li>
-        <li><a href="images/Erastus Arthur - Official CV.pdf" download class="nav-cv-btn">Download CV</a></li>
-      </ul>
-      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
+  <!-- ============ TOP BAR ============ -->
+  <header class="bar" id="bar">
+    <a href="#cover" class="bar__mark" aria-label="Back to the cover">
+      <span class="bar__ea">EA</span>
+      <span class="bar__issue mono">Issue 03 · Dec 2026</span>
+    </a>
+    <nav class="bar__nav" aria-label="Main">
+      <a href="#features">Work</a>
+      <a href="#letter">About</a>
+      <a href="#hire">Hire</a>
+      <a href="#letters">Contact</a>
+      <a href="images/Erastus%20Arthur%20-%20Official%20CV.pdf" class="bar__cv" download>CV ↓</a>
+    </nav>
+  </header>
 
-
-  <!-- ==================== HERO ==================== -->
-  <section id="home" class="hero">
-    <div class="circuit-grid"></div>
-
-    <div class="hero-container">
-      <!-- Left: Text -->
-      <div class="hero-content">
-        <div class="hero-tag">
-          <span class="tag-dot"></span>
-          <span class="mono">Computer Engineer</span>
-        </div>
-
-        <h1 class="hero-title">
-          Hi, I'm<br><span class="name-glow">Erastus</span>
+  <main>
+    <!-- ============ COVER ============ -->
+    <section class="cover" id="cover" aria-label="Cover">
+      <div class="cover__stage" id="cover-stage">
+        <p class="cover__first" data-depth="-14">Erastus</p>
+        <h1 class="cover__name" data-depth="-16" aria-label="Erastus Arthur">
+          <span aria-hidden="true">ARTHUR</span>
         </h1>
+        <picture class="cover__photo" data-depth="16">
+          <img src="images/cover-erastus.webp" width="673" height="928"
+               alt="Erastus Arthur, seated, wearing glasses and a purple, blue and mint print shirt">
+        </picture>
 
-        <div class="typed-line">
-          <span class="mono accent">&gt;&nbsp;</span>
-          <span id="typed-text" class="mono accent"></span>
-          <span class="cursor mono">_</span>
+        <div class="cover__lines cover__lines--left" data-depth="6">
+          <p class="cover__kicker mono">Computer Engineer · KNUST · Accra</p>
+          <p class="cover__tag">Building where <em>hardware</em> meets&nbsp;people.</p>
         </div>
 
-        <p class="hero-bio">
-          Blending hardware and software to build intelligent systems.
-          Based in Ghana — passionate about robotics, Cyber-physical systems, IoT, and
-          creating technology that makes a real impact.
-        </p>
+        <ol class="cover__lines cover__lines--right" data-depth="8">
+          <li><a href="#smartguard"><span class="mono">p.04</span> An ESP32 that watches a neighbourhood</a></li>
+          <li><a href="#rails"><span class="mono">p.06</span> 55 ways to test a payment rail</a></li>
+          <li><a href="#lighting"><span class="mono">p.08</span> A lamp that repairs itself</a></li>
+          <li><a href="#field"><span class="mono">p.12</span> Robotics, taught in sign language</a></li>
+        </ol>
 
-        <div class="hero-btns">
-          <a href="#contact" class="btn-primary">Get in Touch</a>
-          <a href="#projects" class="btn-outline">View Projects</a>
-        </div>
-
-        <div class="hero-socials">
-          <a href="https://github.com/ErastusArthur" target="_blank" title="GitHub" rel="noopener noreferrer">
-            <i class="fa-brands fa-github"></i>
-          </a>
-          <a href="https://www.linkedin.com/in/erastus-arthur" target="_blank" title="LinkedIn" rel="noopener noreferrer">
-            <i class="fa-brands fa-linkedin"></i>
-          </a>
-          <a href="https://www.instagram.com/erastusarthur" target="_blank" title="Instagram" rel="noopener noreferrer">
-            <i class="fa-brands fa-instagram"></i>
-          </a>
+        <div class="cover__foot" data-depth="4">
+          <p class="cover__status"><span class="dot" aria-hidden="true"></span>Open to 2027 internships &amp; freelance builds</p>
+          <div class="barcode" aria-hidden="true">
+            <svg viewBox="0 0 120 34" preserveAspectRatio="none" id="barcode"></svg>
+            <span class="mono">VOL. 03 · NO. 12 · GH</span>
+          </div>
         </div>
       </div>
+      <a href="#contents" class="cover__open mono">Open the issue ↓</a>
+    </section>
 
-      <!-- Right: Photo frame -->
-      <div class="hero-image-wrap">
-        <div class="img-frame">
-          <div class="img-placeholder"><span><img src="images/Pic1.jpeg" alt="Erastus Arthur"></span></div>
-          <div class="img-ring ring-1"></div>
-          <div class="img-ring ring-2"></div>
-          <div class="corner tl"></div>
-          <div class="corner tr"></div>
-          <div class="corner bl"></div>
-          <div class="corner br"></div>
-        </div>
-        <div class="status-badge">
-          <span class="status-dot"></span>
-          <span class="mono">Available for Opportunities</span>
+    <!-- ============ CONTENTS ============ -->
+    <section class="contents paper" id="contents" aria-labelledby="contents-title">
+      <div class="wrap contents__grid">
+        <header class="contents__head">
+          <p class="folio mono">p.02</p>
+          <h2 id="contents-title" class="display">Contents</h2>
+          <p class="lede">A third-year computer engineering student at KNUST. I write firmware for microcontrollers, design the circuits around them, and build the web software that ties them to the people who use them.</p>
+        </header>
+        <ol class="toc">
+          <li><a href="#letter"><span class="toc__n mono">03</span><span class="toc__t">Editor’s letter</span><span class="toc__d">Who I am and what I’m working towards</span></a></li>
+          <li><a href="#smartguard"><span class="toc__n mono">04</span><span class="toc__t">West Legon Smart-Guard</span><span class="toc__d">IoT community alert system on an ESP32</span></a></li>
+          <li><a href="#rails"><span class="toc__n mono">06</span><span class="toc__t">Payment Rail Simulator</span><span class="toc__d">Backend work at NSK AI on the Zerra team</span></a></li>
+          <li><a href="#lighting"><span class="toc__n mono">08</span><span class="toc__t">Self-Healing Lighting</span><span class="toc__d">Fault-detecting LED array, in design</span></a></li>
+          <li><a href="#hunuko"><span class="toc__n mono">09</span><span class="toc__t">Hunuko</span><span class="toc__d">Lecture material turned into animated explanations</span></a></li>
+          <li><a href="#also"><span class="toc__n mono">10</span><span class="toc__t">Also in this issue</span><span class="toc__d">Client sites, PCBs, kiosks, Space Apps</span></a></li>
+          <li><a href="#credits"><span class="toc__n mono">11</span><span class="toc__t">Credits</span><span class="toc__d">Experience, education, toolkit</span></a></li>
+          <li><a href="#field"><span class="toc__n mono">12</span><span class="toc__t">Field notes</span><span class="toc__d">Teaching, outreach and leadership</span></a></li>
+          <li><a href="#hire"><span class="toc__n mono">14</span><span class="toc__t">Work with me</span><span class="toc__d">What I can build for you</span></a></li>
+          <li><a href="#letters"><span class="toc__n mono">15</span><span class="toc__t">Letters</span><span class="toc__d">Get in touch</span></a></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ EDITOR'S LETTER ============ -->
+    <section class="letter" id="letter" aria-labelledby="letter-title">
+      <div class="wrap letter__grid">
+        <figure class="letter__photo">
+          <img src="images/letter-erastus.webp" width="852" height="1280" loading="lazy"
+               alt="Erastus smiling and making a peace sign, seated in front of gold curtains">
+          <figcaption class="mono">Accra, 2026.</figcaption>
+        </figure>
+        <div class="letter__body">
+          <p class="folio mono">p.03 — Editor’s letter</p>
+          <h2 id="letter-title" class="serif-head">I like things you can <em>plug in</em>.</h2>
+          <p class="dropcap">I’m Erastus Kobina Annan Arthur, a Computer Engineering student at Kwame Nkrumah University of Science and Technology in Kumasi, now in my third year with first-class standing. When school is out, I’m home in Accra.</p>
+          <p>Most of my work sits between a circuit and a screen: a sensor on a gate, the ESP32 reading it, and the message that reaches someone’s phone. I’m most at home in embedded systems, robotics and IoT, and I write the backend and web code those devices need. I’m a software developer at NSK AI, where I work on the Zerra team building learning tools for African students.</p>
+          <p>Outside engineering I draw in pencil, design in Figma, write poetry, and write and record gospel music. That’s why this site looks more like a magazine than a résumé.</p>
+          <p class="sign">— Erastus</p>
+
+          <dl class="facts">
+            <div><dt class="mono">Studying</dt><dd>BSc Computer Engineering, KNUST. Expected May 2028</dd></div>
+            <div><dt class="mono">Standing</dt><dd>First Class</dd></div>
+            <div><dt class="mono">Based</dt><dd>Accra &amp; Kumasi, Ghana</dd></div>
+            <div><dt class="mono">Languages</dt><dd>English, Fante, French (learning)</dd></div>
+            <div><dt class="mono">Focus</dt><dd>Embedded systems · Robotics · IoT · Cyber-physical systems · Full-stack web</dd></div>
+          </dl>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div class="scroll-indicator">
-      <span class="mono">scroll</span>
-      <div class="scroll-line"></div>
-    </div>
-  </section>
+    <!-- ============ FEATURES ============ -->
+    <div id="features">
 
-
-  <!-- ==================== ABOUT ==================== -->
-  <section id="about" class="section">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag mono">&lt;about /&gt;</span>
-        <h2 class="section-title">Get to Know Me</h2>
-      </div>
-
-      <div class="about-grid">
-        <!-- Photo column -->
-        <div class="about-img-col reveal">
-          <div class="about-img-frame">
-            <div class="about-img-placeholder"><span><img src="images/Erastus Arthur .png" alt="Erastus Arthur"></span></div>
-            <div class="scan-line"></div>
+      <!-- Feature 1: Smart-Guard -->
+      <article class="feature feature--ink" id="smartguard" aria-labelledby="sg-title">
+        <div class="wrap feature__grid">
+          <header class="feature__head">
+            <p class="folio mono">p.04 — Feature · Embedded / IoT</p>
+            <h2 id="sg-title" class="display display--feature">Smart-<br>Guard</h2>
+            <p class="feature__dek"><em>An ESP32 that watches a neighbourhood gate, and tells people the moment something moves.</em></p>
+          </header>
+          <div class="feature__text">
+            <p>West Legon Smart-Guard is a community intrusion-alert system I designed and defended for <span class="nowrap">CENG 291</span>, Engineering in Society. Sensors on an ESP32 detect someone at a perimeter, and the board pushes an alert to residents in real time over HTTP/MQTT.</p>
+            <ul class="specs mono">
+              <li>C++ · ESP32 · PIR &amp; multi-sensor array</li>
+              <li>HTTP / MQTT alert pipeline</li>
+              <li>Dec 2025 · Course project, KNUST</li>
+            </ul>
+            <a class="link" href="https://github.com/ErastusArthur/ESP32Trials" target="_blank" rel="noopener">Read the firmware on GitHub ↗</a>
           </div>
-          <div class="about-stats">
-            <div class="stat-item">
-              <span class="stat-num">3+</span>
-              <span class="stat-label">Projects</span>
+
+          <figure class="demo demo--sg" aria-labelledby="sg-cap">
+            <svg viewBox="0 0 520 220" class="sg-svg" role="img" aria-label="Diagram: sensor sends a signal to the ESP32, which publishes an alert to a phone">
+              <g class="sg-node" id="sg-sensor">
+                <rect x="14" y="78" width="96" height="64" rx="4"/>
+                <circle cx="62" cy="110" r="14" class="sg-lens"/>
+                <text x="62" y="164">PIR sensor</text>
+              </g>
+              <path id="sg-wire1" d="M110 110 H200" class="sg-wire"/>
+              <g class="sg-node" id="sg-mcu">
+                <rect x="200" y="70" width="120" height="80" rx="3"/>
+                <rect x="232" y="88" width="56" height="44" class="sg-chip"/>
+                <g class="sg-pins"><path d="M206 74v-8M218 74v-8M230 74v-8M242 74v-8M254 74v-8M266 74v-8M278 74v-8M290 74v-8M302 74v-8M314 74v-8"/><path d="M206 146v8M218 146v8M230 146v8M242 146v8M254 146v8M266 146v8M278 146v8M290 146v8M302 146v8M314 146v8"/></g>
+                <text x="260" y="176">ESP32</text>
+              </g>
+              <path id="sg-wire2" d="M320 110 C360 110 370 60 410 60" class="sg-wire sg-wire--air"/>
+              <g class="sg-node" id="sg-phone">
+                <rect x="410" y="22" width="84" height="150" rx="10"/>
+                <rect x="420" y="40" width="64" height="104" rx="2" class="sg-screen"/>
+                <text x="452" y="84" class="sg-msg" id="sg-msg1"></text>
+                <text x="452" y="98" class="sg-msg" id="sg-msg2"></text>
+                <text x="452" y="112" class="sg-msg sg-msg--t" id="sg-msg3"></text>
+                <text x="452" y="194">Resident</text>
+              </g>
+              <circle r="5" class="sg-pulse" id="sg-pulse" cx="-20" cy="-20"/>
+            </svg>
+            <div class="demo__controls">
+              <button class="btn btn--accent" id="sg-trigger" type="button">Trigger the sensor</button>
+              <pre class="log mono" id="sg-log" aria-label="Event log" aria-live="polite">&gt; system armed. waiting for motion…</pre>
             </div>
-            <div class="stat-item">
-              <span class="stat-num">2</span>
-              <span class="stat-label">Internships</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-num"><i class="fa-solid fa-infinity"></i></span>
-              <span class="stat-label">Curiosity</span>
-            </div>
-          </div>
+            <figcaption id="sg-cap" class="mono cap">Interactive diagram of how the system works. Not live data.</figcaption>
+          </figure>
         </div>
+      </article>
 
-        <!-- Text column -->
-        <div class="about-text-col reveal">
-          <h3 class="about-name">Erastus Kobina Annan Arthur</h3>
-          <p class="about-bio">
-            I'm a dedicated Computer Engineering student at KNUST driven by a profound fascination
-            for technology and innovation. My passion lies at the intersection of hardware and software,
-            with a core focus on robotics and embedded systems — creating intelligent devices that interact with the
-            physical world.
-          </p>
-          <p class="about-bio">
-            I combine microcontroller programming and software development to build innovative solutions.
-            Based in Ghana, my curiosity extends beyond code; I embrace art, poetry, and music as creative
-            outlets that sharpen my problem-solving skills and foster outside-the-box thinking.
-          </p>
+      <!-- Feature 2: Payment rails -->
+      <article class="feature feature--paper paper" id="rails" aria-labelledby="rails-title">
+        <div class="wrap feature__grid feature__grid--flip">
+          <header class="feature__head">
+            <p class="folio mono">p.06 — Feature · Backend / Fintech</p>
+            <h2 id="rails-title" class="display display--feature">55 ways<br>to test a<br>payment rail</h2>
+            <p class="feature__dek"><em>Software Developer, NSK AI (Zerra) · Aug 2026 – present</em></p>
+          </header>
+          <div class="feature__text">
+            <p>I joined the Zerra developers team as one of five mentees picked from NSK AI’s <em>The Build</em> hackathon. My first big piece was the Track D Payment Rail Simulator, an engine that plays a transaction through every step and checks it behaves the way the rules say it should before anything reaches staging.</p>
+            <p>I wrote and validated 55 YAML test scenarios covering successes, failures and reversals, plus compliance documentation against Nigeria’s CBN rules and its NDPR/NDPA data-protection laws. Around that I manage schema changes with Alembic migrations, and I standardised local setups on Docker and Supabase so they behave the same on every teammate’s machine.</p>
+            <ul class="specs mono">
+              <li>Python · FastAPI · Alembic · PostgreSQL</li>
+              <li>Docker · Supabase · YAML scenario suites</li>
+              <li>CBN · NDPR · NDPA documentation</li>
+            </ul>
+          </div>
 
-          <div class="about-info-grid">
-            <div class="info-item">
-              <span class="info-label mono">// Location</span>
-              <span class="info-value">Accra, Ghana</span>
+          <figure class="demo demo--rails" aria-labelledby="rails-cap">
+            <div class="rails-tabs" role="tablist" aria-label="Example scenarios">
+              <button role="tab" aria-selected="true" data-scn="ok" class="mono">transfer_success.yaml</button>
+              <button role="tab" aria-selected="false" data-scn="funds" class="mono">insufficient_funds.yaml</button>
+              <button role="tab" aria-selected="false" data-scn="timeout" class="mono">switch_timeout.yaml</button>
             </div>
-            <div class="info-item">
-              <span class="info-label mono">// University</span>
-              <span class="info-value">KNUST, Kumasi</span>
+            <pre class="yaml mono" id="rails-yaml"></pre>
+            <ol class="rails-steps" id="rails-steps"></ol>
+            <div class="demo__controls">
+              <button class="btn btn--ink" id="rails-run" type="button">Run scenario</button>
+              <p class="rails-result mono" id="rails-result" aria-live="polite">Pick a scenario and run it.</p>
             </div>
-            <div class="info-item">
-              <span class="info-label mono">// Programme</span>
-              <span class="info-value">BSc. Computer Engineering</span>
-            </div>
-            <div class="info-item">
-              <span class="info-label mono">// Currently</span>
-              <span class="info-value">Building & Learning</span>
-            </div>
-            <div class="info-item">
-              <span class="info-label mono">// Languages</span>
-              <span class="info-value">English · Fante · French (Beginner)</span>
-            </div>
-            <div class="info-item">
-              <span class="info-label mono">// Interests</span>
-              <span class="info-value">Robotics · IoT · Embedded · Art · Music</span>
-            </div>
+            <figcaption id="rails-cap" class="mono cap">Example scenarios written for this page to show the format. The real suites are private.</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- Feature 3: Self-healing lighting -->
+      <article class="feature feature--plum" id="lighting" aria-labelledby="light-title">
+        <div class="wrap feature__grid">
+          <header class="feature__head">
+            <p class="folio mono">p.08 — Feature · Hardware / Control</p>
+            <h2 id="light-title" class="display display--feature">A lamp that<br>repairs itself</h2>
+            <p class="feature__dek"><em>Intelligent Self-Healing Lighting System. In design and simulation.</em></p>
+          </header>
+          <div class="feature__text">
+            <p>Five LEDs sit on a removable module. Each one has its current measured by an ACS712 sensor, and LDRs check the light actually coming out. When an LED fails, an Arduino Nano notices the drop and flags it. A 24&nbsp;V PLC-driven lifting rail then brings the module down so it can be swapped. The control side sits behind optocouplers so the high-voltage side can’t reach the microcontroller.</p>
+            <p>I started on an ESP32 and moved the prototype to an Arduino Nano.</p>
+            <ul class="specs mono">
+              <li>Arduino Nano · ACS712 · LDRs · Optocouplers</li>
+              <li>24 V PLC ladder logic · Lifting rail</li>
+              <li>2026 · In progress</li>
+            </ul>
           </div>
 
-          <a href="images/Erastus Arthur - Official CV.pdf" download class="btn-primary">
-            <i class="fa-solid fa-download"></i> Download CV
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ==================== SKILLS ==================== -->
-  <section id="skills" class="section section-alt">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag mono">&lt;skills /&gt;</span>
-        <h2 class="section-title">My Skills</h2>
-      </div>
-
-      <div class="skills-grid">
-
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
-          <h3>Web Development</h3>
-          <p>Building responsive, full-stack websites and applications using HTML, CSS, and JavaScript — including Firebase backends with authentication, storage, and real-time databases.</p>
-          <div class="skill-tags">
-            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Firebase</span>
-          </div>
-          <a href="https://github.com/ErastusArthur/Personal-web-project" target="_blank" class="skill-link" rel="noopener noreferrer">
-            View on GitHub <i class="fa-solid fa-arrow-right"></i>
-          </a>
-        </div>
-
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fa-solid fa-microchip"></i></div>
-          <h3>Microcontroller Programming</h3>
-          <p>Programming Arduino and ESP32 microcontrollers for embedded systems and IoT applications — from sensor integration to real-time alert systems.</p>
-          <div class="skill-tags">
-            <span>Arduino</span><span>ESP32</span><span>C/C++</span><span>IoT</span>
-          </div>
-          <a href="https://github.com/ErastusArthur/ESP32Trials" target="_blank" class="skill-link" rel="noopener noreferrer">
-            View on GitHub <i class="fa-solid fa-arrow-right"></i>
-          </a>
-        </div>
-
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
-          <h3>Python Programming</h3>
-          <p>Writing clean, efficient Python for automation, CLI tools, data processing, and REST API integrations — with real-world experience from a dedicated Python internship.</p>
-          <div class="skill-tags">
-            <span>Python</span><span>CLI</span><span>REST APIs</span><span>Automation</span>
-          </div>
-          <a href="https://github.com/ErastusArthur/python_studies" target="_blank" class="skill-link" rel="noopener noreferrer">
-            View on GitHub <i class="fa-solid fa-arrow-right"></i>
-          </a>
-        </div>
-
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
-          <h3>PCB Design & Assembly</h3>
-          <p>Designing printed circuit boards with KiCAD and assembling them hands-on — including soldering, prototyping, and hardware testing for real-world embedded applications.</p>
-          <div class="skill-tags">
-            <span>KiCAD</span><span>Soldering</span><span>PCB</span><span>Prototyping</span>
-          </div>
-        </div>
-
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fa-solid fa-drafting-compass"></i></div>
-          <h3>CAD / 3D Modeling</h3>
-          <p>Creating detailed mechanical parts and assemblies in SolidWorks for engineering design — bridging the gap between digital models and physical hardware.</p>
-          <div class="skill-tags">
-            <span>SolidWorks</span><span>3D Modeling</span><span>CAD</span>
-          </div>
-        </div>
-
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fa-solid fa-pen-nib"></i></div>
-          <h3>Creative Writing</h3>
-          <p>Crafting poetry, music, and art as a creative counterbalance to engineering — a perspective that fuels outside-the-box thinking and human-centered design.</p>
-          <div class="skill-tags">
-            <span>Poetry</span><span>Music</span><span>Art</span>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ==================== EXPERIENCE ==================== -->
-  <section id="experience" class="section">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag mono">&lt;experience /&gt;</span>
-        <h2 class="section-title">Experience and Extracurriculars</h2>
-      </div>
-
-      <div class="timeline">
-
-        <div class="timeline-item reveal">
-  <div class="tl-dot"></div>
-  <div class="tl-date mono">May 2026</div>
-  <div class="tl-card">
-    <div class="tl-header">
-      <div>
-        <h3 class="tl-role">Cybersecurity Analyst – Job Simulation</h3>
-        <span class="tl-company mono">Commonwealth Bank (via Forage) &nbsp;·&nbsp; Remote</span>
-      </div>
-      <span class="tl-badge green">Cybersecurity</span>
-    </div>
-    <ul class="tl-list">
-      <li>Investigated fraudulent transactions using Splunk, analysing event logs to identify suspicious patterns and support incident response decisions</li>
-      <li>Designed a security awareness infographic aligned with ACSC guidelines to educate staff on recognising and responding to cyber threats</li>
-      <li>Performed web application penetration testing, identifying and documenting vulnerabilities in a controlled simulated environment</li>
-    </ul>
-    <div class="tag-row">
-      <span>Cybersecurity</span><span>Splunk</span><span>Penetration Testing</span><span>ACSC</span><span>Incident Response</span>
-    </div>
-  </div>
-</div>
-
-        <div class="timeline-item reveal">
-          <div class="tl-dot"></div>
-          <div class="tl-date mono">Mar 2026 – Apr 2026</div>
-          <div class="tl-card">
-            <div class="tl-header">
-              <div>
-                <h3 class="tl-role">Python Development Intern</h3>
-                <span class="tl-company mono">Codveda Technologies &nbsp;·&nbsp; Remote</span>
+          <figure class="demo demo--light" aria-labelledby="light-cap">
+            <p class="demo__hint mono">Click an LED to make it fail.</p>
+            <div class="rail" id="rail">
+              <div class="rail__track" aria-hidden="true"></div>
+              <div class="module" id="module">
+                <div class="leds" id="leds"></div>
               </div>
-              <span class="tl-badge">Python</span>
             </div>
-            <ul class="tl-list">
-              <li>Built a real-time cryptocurrency price tracker using the CoinGecko API, delivering live market data for multiple coins via a clean CLI interface</li>
-              <li>Developed a CLI To-Do List app with JSON-based persistent storage, enabling reliable task management across sessions</li>
-              <li>Engineered a Word Counter with keyword search feature, automating document frequency and occurrence reporting</li>
-            </ul>
-            <div class="tag-row">
-              <span>Python</span><span>REST APIs</span><span>CLI</span><span>JSON</span><span>CoinGecko API</span>
+            <div class="meters" id="meters" aria-live="polite"></div>
+            <div class="demo__controls">
+              <button class="btn btn--accent" id="light-reset" type="button">Swap module &amp; reset</button>
+              <p class="mono light-status" id="light-status">All 5 LEDs drawing normal current.</p>
             </div>
-          </div>
+            <figcaption id="light-cap" class="mono cap">Simplified model of the control logic. Current values are illustrative.</figcaption>
+          </figure>
         </div>
+      </article>
 
-        <div class="timeline-item reveal">
-          <div class="tl-dot"></div>
-          <div class="tl-date mono">Jan 2026 – Mar 2026</div>
-          <div class="tl-card">
-            <div class="tl-header">
-              <div>
-                <h3 class="tl-role">Robotics &amp; Control Engineer Intern</h3>
-                <span class="tl-company mono">Johnson &amp; Johnson (via Forage) &nbsp;·&nbsp; Remote</span>
+      <!-- Feature 4: Hunuko -->
+      <article class="feature feature--ink" id="hunuko" aria-labelledby="hunuko-title">
+        <div class="wrap feature__grid feature__grid--flip">
+          <header class="feature__head">
+            <p class="folio mono">p.09 — Feature · AI / EdTech</p>
+            <h2 id="hunuko-title" class="display display--feature">Hunuko</h2>
+            <p class="feature__dek"><em>“Hunu” is to see, in Twi. “Ko” is to study, in Yoruba.</em></p>
+          </header>
+          <div class="feature__text">
+            <p>Hunuko (first built as CogniFlow) is an EdTech platform I’m building with a pan-African team, Animatrix. It started at NSK AI’s <em>The Build 2026</em> hackathon. You upload lecture material, and it turns each concept into a visual, animated explanation, then into flashcards, quizzes and a live tutor chat.</p>
+            <p>My part has been the document side: an asynchronous pipeline that takes unstructured PDFs and slides and turns them into structured concept maps the animation layer can use.</p>
+            <ul class="specs mono">
+              <li>Next.js · TypeScript · Tailwind · Framer Motion</li>
+              <li>FastAPI · Firebase · Gemini · Groq</li>
+              <li>May 2026 – present · Team Animatrix</li>
+            </ul>
+            <a class="link" href="https://github.com/Animatrix-CogniFlow/CogniFlow" target="_blank" rel="noopener">Hackathon repository ↗</a>
+          </div>
+
+          <figure class="demo demo--hunuko" aria-labelledby="hk-cap">
+            <div class="hk">
+              <div class="hk__slide">
+                <p class="mono hk__src">Lecture 4 · slide 12</p>
+                <p class="hk__line">Ohm’s law: <strong>V = I × R</strong></p>
+                <p class="hk__line hk__line--dim">For a fixed voltage, current falls as resistance rises.</p>
               </div>
-              <span class="tl-badge green">Robotics</span>
-            </div>
-            <ul class="tl-list">
-              <li>Analysed robotic control code to identify performance gaps, applying structured problem-solving to diagnose root causes</li>
-              <li>Implemented data-driven solutions that enhanced system precision, responsiveness, and operational reliability</li>
-              <li>Collaborated cross-functionally to evaluate diagnostic findings and propose design enhancements</li>
-            </ul>
-            <div class="tag-row">
-              <span>Robotics</span><span>Control Systems</span><span>Diagnostics</span><span>Systems Analysis</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ==================== PROJECTS ==================== -->
-  <section id="projects" class="section section-alt">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag mono">&lt;projects /&gt;</span>
-        <h2 class="section-title">My Projects</h2>
-      </div>
-
-      <div class="projects-grid">
-
-<div class="project-card featured reveal">
-  <div class="project-img">
-    <div class="proj-placeholder"><img src="images/cogniflow.jpg" alt="CogniFlow"></i></div>
-  </div>
-  <div class="project-content">
-    <span class="proj-badge orange">Hackathon</span>
-    <h3>CogniFlow</h3>
-    <p>An AI-powered educational platform built for the NSK AI "The Build 2026" hackathon with Team Animatrix. CogniFlow helps students learn smarter — upload your study materials and have them animated with explanations, flashcards, and an AI live chat session via an LLM pipeline. Built with a React/Vite frontend on Vercel and Firebase Auth, with a FastAPI backend on Render in progress.</p>
-    <div class="tag-row">
-      <span>React</span><span>Vite</span><span>Firebase</span><span>FastAPI</span><span>AI/LLM</span><span>Vercel</span>
-    </div>
-    <div class="project-links">
-      <a href="https://github.com/Animatrix-CogniFlow/CogniFlow" class="btn-sm-outline" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
-      <span class="proj-badge orange">Completed</span>
-    </div>
-  </div>
-</div>
-
-        <!-- Featured -->
-        <div class="project-card featured reveal">
-          <div class="project-img">
-            <div class="proj-placeholder"><img src="images/arthurco_site.png" alt="Arthurco Builders"></i></div>
-          </div>
-          <div class="project-content">
-            <span class="proj-badge orange">Featured</span>
-            <h3>Arthurco Builders Website</h3>
-            <p>A full-stack business website independently designed and built from scratch — Firebase Firestore/Auth/Storage backend, admin panel with full CRUD for listings, and a connected contact form. Currently being refined ahead of official deployment.</p>
-            <div class="tag-row">
-              <span>HTML/CSS/JS</span><span>Firebase</span><span>Firestore</span><span>Admin Panel</span>
-            </div>
-            <div class="project-links">
-              <span class="proj-badge orange">Coming Soon</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-img sm">
-            <div class="proj-placeholder sm"><i class="fa-solid fa-shield-halved"></i></div>
-          </div>
-          <div class="project-content">
-            <h3>IoT Security Alert System</h3>
-            <p>Community security system using sensors and microcontrollers to detect and notify users of unauthorized intrusions in real time.</p>
-            <div class="tag-row">
-              <span>IoT</span><span>Microcontrollers</span><span>Sensors</span><span>C++</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/ErastusArthur/ESP32Trials/blob/main/IoT%20Alert%20System%20Code" class="btn-sm-outline" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-img sm">
-            <div class="proj-placeholder sm"><i class="fa-brands fa-python"></i></div>
-          </div>
-          <div class="project-content">
-            <h3>Student Grading System</h3>
-            <p>Collaborative Python project using external libraries to automate grade calculations and manage student records efficiently.</p>
-            <div class="tag-row">
-              <span>Python</span><span>Automation</span><span>Data Management</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/Python-Project-Group-3/project1" class="btn-sm-outline" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-img sm">
-            <div class="proj-placeholder sm"><i class="fa-solid fa-bolt"></i></div>
-          </div>
-          <div class="project-content">
-            <h3>Rechargeable Lamp &amp; Charger</h3>
-            <p>Designed and assembled rechargeable electronics using KiCAD for PCB layout, with hands-on soldering and hardware prototyping.</p>
-            <div class="tag-row">
-              <span>KiCAD</span><span>PCB</span><span>Soldering</span>
-            </div>
-            <div class="project-links">
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-img sm">
-            <div class="proj-placeholder sm"><i class="fa-solid fa-music"></i></div>
-          </div>
-          <div class="project-content">
-            <h3>Music Catalogue</h3>
-            <p>A personal collection of original gospel contemporary music — a creative intersection of faith, poetry, and sound built over the years.</p>
-            <div class="tag-row">
-              <span>Music</span><span>Creative</span><span>Gospel</span>
-            </div>
-            <div class="project-links">
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ==================== EDUCATION ==================== -->
-  <section id="education" class="section">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag mono">&lt;education /&gt;</span>
-        <h2 class="section-title">Education</h2>
-      </div>
-
-      <div class="edu-timeline">
-
-        <div class="edu-item reveal">
-          <div class="edu-dot"></div>
-          <div class="edu-card">
-            <div class="edu-header">
-              <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
-              <div class="edu-info">
-                <h3>Kwame Nkrumah University of Science &amp; Technology</h3>
-                <span class="edu-degree mono">BSc. Computer Engineering</span>
+              <div class="hk__arrow mono" aria-hidden="true">→ scene</div>
+              <div class="hk__scene">
+                <svg viewBox="0 0 260 150" aria-hidden="true">
+                  <path id="hk-loop" d="M40 30 H220 V120 H40 Z" class="hk__wire"/>
+                  <g class="hk__bat"><rect x="26" y="60" width="28" height="30"/><text x="40" y="80">V</text></g>
+                  <g class="hk__res"><path d="M110 30 l6 -9 l10 18 l10 -18 l10 18 l10 -18 l6 9" /></g>
+                  <g id="hk-dots"></g>
+                </svg>
+                <label class="hk__ctl mono">R = <output id="hk-rv">4</output> Ω
+                  <input type="range" id="hk-r" min="1" max="10" value="4" aria-label="Resistance in ohms">
+                </label>
+                <p class="hk__readout mono" id="hk-i">I = 3.00 A at 12 V</p>
               </div>
-              <span class="edu-date mono">2025 – 2028</span>
             </div>
-            <div class="edu-details">
-              <span class="edu-badge orange">Sophomore Year</span>
-              <p>Relevant courses: Electrical Machines, Basic Electronics, C Programming, Semiconductor Devices, Communication Systems, Discrete Structures, Applied Electricity, Basic Mechanics, Fundamentals of Electrical Control &amp; PLC Systems, Calculus, Algebra.</p>
-            </div>
-          </div>
+            <figcaption id="hk-cap" class="mono cap">My own illustration of the idea of turning a slide into a scene. It is not Hunuko’s interface.</figcaption>
+          </figure>
         </div>
-
-        <div class="edu-item reveal">
-          <div class="edu-dot"></div>
-          <div class="edu-card">
-            <div class="edu-header">
-              <div class="edu-icon"><i class="fa-solid fa-school"></i></div>
-              <div class="edu-info">
-                <h3>Akosombo International School</h3>
-                <span class="edu-degree mono">High School Diploma (WASSCE)</span>
-              </div>
-              <span class="edu-date mono">2022 – 2024</span>
-            </div>
-            <div class="edu-details">
-              <span class="edu-badge green">Senior Chapel Prefect</span>
-              <p>Led a 17-member student council executive team, organized school-wide weekly services, and demonstrated strong planning and leadership throughout.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="edu-item reveal">
-          <div class="edu-dot"></div>
-          <div class="edu-card">
-            <div class="edu-header">
-              <div class="edu-icon"><i class="fa-solid fa-book"></i></div>
-              <div class="edu-info">
-                <h3>Little Flower Montessori School</h3>
-                <span class="edu-degree mono">Primary &amp; Junior High Education</span>
-              </div>
-              <span class="edu-date mono">2013 – 2021</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
+      </article>
     </div>
-  </section>
 
+    <!-- ============ ALSO IN THIS ISSUE ============ -->
+    <section class="also paper" id="also" aria-labelledby="also-title">
+      <div class="wrap">
+        <p class="folio mono">p.10</p>
+        <h2 id="also-title" class="display display--section">Also in this issue</h2>
 
-  <!-- ==================== LEADERSHIP ==================== -->
-  <section id="leadership" class="section section-alt">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag mono">&lt;leadership /&gt;</span>
-        <h2 class="section-title">Leadership &amp; Volunteering</h2>
+        <div class="also__lead">
+          <figure class="also__shot">
+            <img src="images/arthurco_site.png" width="1350" height="778" loading="lazy" alt="Arthurco Builders homepage: dark page, heading reads Find Your Perfect Home With Us">
+          </figure>
+          <div>
+            <p class="mono also__meta">Client work · Mar 2026 – present</p>
+            <h3 class="serif-head serif-head--sm">Arthurco Builders</h3>
+            <p>A property website for a Ghanaian builder, which I designed and built alone. Visitors browse apartments and request quotes. The owner manages listings from an admin panel with full create, edit and delete, backed by Firebase Firestore, Auth and Storage.</p>
+            <p class="mono also__stack">HTML · CSS · JavaScript · Firebase</p>
+          </div>
+        </div>
+
+        <ul class="also__list">
+          <li>
+            <span class="mono also__meta">Oct 2026</span>
+            <h3>Junior Astronaut Mission trainer</h3>
+            <p>NASA Space Apps Challenge 2026. I was the team’s system architecture design engineer on a training experience for young space enthusiasts.</p>
+          </li>
+          <li>
+            <span class="mono also__meta">2026 · Design</span>
+            <h3>Offline hostel visitor kiosk</h3>
+            <p>An Android tablet locked in kiosk mode with a fingerprint scanner and QR/PIN checkout. It keeps working without internet and syncs when it’s back.</p>
+          </li>
+          <li>
+            <span class="mono also__meta">Hardware</span>
+            <h3>Rechargeable lamp &amp; charger</h3>
+            <p>PCB laid out in KiCAD, then assembled and soldered by hand.</p>
+          </li>
+          <li>
+            <span class="mono also__meta">Mar – Apr 2026</span>
+            <h3>Python CLI tools</h3>
+            <p>A live crypto price tracker on the CoinGecko API, a to-do manager with JSON storage, and a keyword word-counter, built as a Codveda intern. <a class="link" href="https://github.com/ErastusArthur/python_studies" target="_blank" rel="noopener">Code ↗</a></p>
+          </li>
+          <li>
+            <span class="mono also__meta">Jul 2025</span>
+            <h3>Student grading system</h3>
+            <p>A group Python project that automates grade calculation and keeps student records. <a class="link" href="https://github.com/Python-Project-Group-3/project1" target="_blank" rel="noopener">Code ↗</a></p>
+          </li>
+        </ul>
       </div>
+    </section>
 
-      <div class="lead-grid">
+    <!-- ============ CREDITS ============ -->
+    <section class="credits" id="credits" aria-labelledby="credits-title">
+      <div class="wrap">
+        <p class="folio mono">p.11</p>
+        <h2 id="credits-title" class="display display--section">Credits</h2>
 
-        <div class="lead-card reveal">
-          <div class="lead-icon"><i class="fa-solid fa-robot"></i></div>
-          <div class="lead-body">
-            <h3>ACES – Robotics Committee</h3>
-            <span class="lead-org mono">Association of Computer Engineering Students, KNUST</span>
-            <span class="lead-date mono">Nov 2025 – Present</span>
-            <ul>
-              <li>Delivered microcontroller training sessions to strengthen students' hardware programming skills</li>
-              <li>Organized departmental robotics competitions promoting innovation and teamwork</li>
-            </ul>
+        <div class="credits__grid">
+          <div>
+            <h3 class="credits__h mono">Experience</h3>
+            <table class="ledger">
+              <tbody>
+                <tr><th scope="row">Software Developer</th><td>NSK AI (Zerra) · Remote</td><td class="mono">Aug 2026 – now</td></tr>
+                <tr><th scope="row">Intern</th><td>Ecobank Ghana · Banking operations &amp; customer relations</td><td class="mono">Sep – Oct 2026</td></tr>
+                <tr><th scope="row">Python Development Intern</th><td>Codveda Technologies · Remote</td><td class="mono">Mar – Apr 2026</td></tr>
+                <tr><th scope="row">Cybersecurity simulation</th><td>Commonwealth Bank via Forage · Splunk fraud investigation, web pen-testing</td><td class="mono">May 2026</td></tr>
+                <tr><th scope="row">Robotics &amp; control simulation</th><td>Johnson &amp; Johnson via Forage · Control-code analysis</td><td class="mono">Jan – Mar 2026</td></tr>
+              </tbody>
+            </table>
+
+            <h3 class="credits__h mono">Education</h3>
+            <table class="ledger">
+              <tbody>
+                <tr><th scope="row">BSc Computer Engineering</th><td>KNUST, Kumasi · First Class</td><td class="mono">Exp. May 2028</td></tr>
+                <tr><th scope="row">WASSCE</th><td>Akosombo International School · Senior Chapel Prefect</td><td class="mono">2022 – 2024</td></tr>
+              </tbody>
+            </table>
+            <p class="credits__course">Coursework includes data structures &amp; algorithms, discrete structures, electrical control &amp; PLC systems, communication systems, signals &amp; systems, microprocessors, linear electronics and applied electricity.</p>
+          </div>
+
+          <div class="toolkit">
+            <h3 class="credits__h mono">Toolkit</h3>
+            <dl>
+              <dt>Embedded &amp; hardware</dt>
+              <dd>ESP32, Arduino, C/C++, sensors (PIR, LDR, ACS712), PLC ladder logic, KiCAD, soldering, Proteus, SolidWorks</dd>
+              <dt>Software</dt>
+              <dd>Python, FastAPI, JavaScript, TypeScript, React, Next.js, SQL, HTML/CSS, Tailwind</dd>
+              <dt>Infrastructure</dt>
+              <dd>Docker, Supabase, Firebase, PostgreSQL, Alembic, Git &amp; GitHub, Linux, Splunk, REST, MQTT</dd>
+              <dt>Design</dt>
+              <dd>Figma, Photoshop, Lightroom, Canva, pencil</dd>
+            </dl>
           </div>
         </div>
-
-        <div class="lead-card reveal">
-          <div class="lead-icon"><i class="fa-solid fa-award"></i></div>
-          <div class="lead-body">
-            <h3>ACES – Scholarships &amp; Internships Committee</h3>
-            <span class="lead-org mono">Association of Computer Engineering Students, KNUST</span>
-            <span class="lead-date mono">Nov 2025 – Present</span>
-            <ul>
-              <li>Identified and shared scholarship opportunities, guiding students through application processes</li>
-              <li>Monitored internship experiences to promote student professional development</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="lead-card reveal">
-          <div class="lead-icon"><i class="fa-solid fa-users"></i></div>
-          <div class="lead-body">
-            <h3>Senior Chapel Prefect</h3>
-            <span class="lead-org mono">Student-Pastoral Council, Akosombo International School</span>
-            <span class="lead-date mono">Jun 2023 – Jun 2024</span>
-            <ul>
-              <li>Led a 17-member executive team, overseeing operations and council coordination</li>
-              <li>Organized weekly services for the entire student body</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="lead-card reveal">
-          <div class="lead-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
-          <div class="lead-body">
-            <h3>Volunteer Educator</h3>
-            <span class="lead-org mono">Bishop Bower's JHS &amp; Community, Accra</span>
-            <span class="lead-date mono">Dec 2025</span>
-            <ul>
-              <li>Delivered an introductory programming workshop to promote digital literacy</li>
-              <li>Engaged with students to inspire interest in technology and engineering</li>
-            </ul>
-          </div>
-        </div>
-
       </div>
-    </div>
-  </section>
+    </section>
 
-
-  <!-- ==================== CONTACT ==================== -->
-  <section id="contact" class="section">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag mono">&lt;contact /&gt;</span>
-        <h2 class="section-title">Get In Touch</h2>
+    <!-- ============ FIELD NOTES ============ -->
+    <section class="field indigo" id="field" aria-labelledby="field-title">
+      <div class="wrap field__grid">
+        <div>
+          <p class="folio mono">p.12</p>
+          <h2 id="field-title" class="display display--section">Field notes</h2>
+          <p class="pull">Most of what I know, I learned by teaching it to someone else.</p>
+        </div>
+        <ol class="notes">
+          <li><span class="mono">Jun 2026 · Kumasi</span><h3>School for the deaf: STEM &amp; internet safety</h3><p>Co-led a session on phishing, cyberbullying and hands-on robot assembly, with live sign-language interpretation.</p></li>
+          <li><span class="mono">Nov 2025 – now · KNUST</span><h3>ACES Deputy Committee Head, Robotics &amp; Academics</h3><p>Run embedded C/C++ microcontroller workshops for students and help organise departmental robotics competitions. I also sit on the Scholarships &amp; Internships Committee.</p></li>
+          <li><span class="mono">Dec 2025 · Accra</span><h3>ESP32 &amp; Arduino workshop</h3><p>A hands-on session teaching teenagers to program microcontrollers, plus an intro-to-programming workshop at Bishop Bower’s JHS.</p></li>
+          <li><span class="mono">Oct – Dec 2025</span><h3>SAT tutoring</h3><p>One-on-one and group tutoring for high-school graduates in quantitative and verbal reasoning.</p></li>
+        </ol>
       </div>
+    </section>
 
-      <div class="contact-grid">
+    <!-- ============ BACK PAGES ============ -->
+    <section class="back paper" aria-labelledby="back-title">
+      <div class="wrap back__grid">
+        <p class="folio mono">p.13 — Back pages</p>
+        <h2 id="back-title" class="serif-head">Off the clock.</h2>
+        <p class="back__text">I write poetry, short stories and a longer novel. I write and record contemporary gospel music, draw in pencil, and design logos and interfaces. None of it is on the CV, but all of it shapes how I build.</p>
+      </div>
+    </section>
 
-        <div class="contact-info reveal">
-          <p class="contact-tagline">
-            Have a project in mind, an opportunity to share, or just want to connect?
-            My inbox is always open.
-          </p>
-
-          <div class="contact-items">
-            <a href="mailto:erastusarthur@gmail.com" class="contact-item">
-              <div class="ci-icon"><i class="fa-solid fa-envelope"></i></div>
-              <span>erastusarthur@gmail.com</span>
-            </a>
-            <a href="tel:+233599773555" class="contact-item">
-              <div class="ci-icon"><i class="fa-solid fa-phone"></i></div>
-              <span>+233 59 977 3555</span>
-            </a>
-            <div class="contact-item">
-              <div class="ci-icon"><i class="fa-solid fa-location-dot"></i></div>
-              <span>Accra, Ghana</span>
-            </div>
+    <!-- ============ HIRE ============ -->
+    <section class="hire" id="hire" aria-labelledby="hire-title">
+      <div class="wrap">
+        <p class="folio mono">p.14</p>
+        <h2 id="hire-title" class="display display--section">Work with me</h2>
+        <div class="hire__grid">
+          <div class="hire__item">
+            <h3>Websites for small businesses</h3>
+            <p>Fast, simple sites you can update yourself, with an admin panel when you need one. See Arthurco Builders.</p>
           </div>
-
-          <div class="contact-socials">
-            <a href="https://github.com/ErastusArthur" target="_blank" title="GitHub" rel="noopener noreferrer">
-              <i class="fa-brands fa-github"></i>
-            </a>
-            <a href="https://www.linkedin.com/in/erastus-arthur" target="_blank" title="LinkedIn" rel="noopener noreferrer">
-              <i class="fa-brands fa-linkedin"></i>
-            </a>
-            <a href="https://www.instagram.com/erastusarthur" target="_blank" title="Instagram" rel="noopener noreferrer">
-              <i class="fa-brands fa-instagram"></i>
-            </a>
+          <div class="hire__item">
+            <h3>IoT &amp; embedded prototypes</h3>
+            <p>Sensor-to-phone systems on ESP32 or Arduino, from breadboard to a working demo.</p>
           </div>
+          <div class="hire__item">
+            <h3>Workshops</h3>
+            <p>Beginner-friendly microcontroller and programming sessions for schools and clubs.</p>
+          </div>
+          <div class="hire__item hire__item--cta">
+            <h3>Internships, 2027</h3>
+            <p>Embedded, robotics, backend or full-stack roles, in Ghana or remote.</p>
+            <a href="#letters" class="btn btn--accent">Start a conversation</a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-          <a href="images/Erastus Arthur - Official CV.pdf" download class="btn-primary">
-            <i class="fa-solid fa-download"></i> Download CV
-          </a>
+    <!-- ============ LETTERS / CONTACT ============ -->
+    <section class="letters paper" id="letters" aria-labelledby="letters-title">
+      <div class="wrap letters__grid">
+        <div>
+          <p class="folio mono">p.15</p>
+          <h2 id="letters-title" class="display display--section">Letters</h2>
+          <p class="lede">Have a project, a role or a question? Write in.</p>
+          <ul class="direct">
+            <li><span class="mono">Email</span><a href="mailto:erastusarthur@gmail.com">erastusarthur@gmail.com</a></li>
+            <li><span class="mono">Phone</span><a href="tel:+233599773555">+233 59 977 3555</a></li>
+            <li><span class="mono">GitHub</span><a href="https://github.com/ErastusArthur" target="_blank" rel="noopener">ErastusArthur ↗</a></li>
+            <li><span class="mono">LinkedIn</span><a href="https://www.linkedin.com/in/erastus-arthur" target="_blank" rel="noopener">erastus-arthur ↗</a></li>
+            <li><span class="mono">Instagram</span><a href="https://www.instagram.com/erastusarthur" target="_blank" rel="noopener">@erastusarthur ↗</a></li>
+            <li><span class="mono">CV</span><a href="images/Erastus%20Arthur%20-%20Official%20CV.pdf" download>Download PDF ↓</a></li>
+          </ul>
         </div>
 
-        <div class="contact-form-wrap reveal">
-          <form class="contact-form" id="contact-form" action="https://formspree.io/f/xpqbrgvl" method="POST">
-            <div class="form-group">
-              <label for="name" class="mono">// Name</label>
-              <input type="text" id="name" name="name" placeholder="Your full name" required>
-            </div>
-            <div class="form-group">
-              <label for="email" class="mono">// Email</label>
-              <input type="email" id="email" name="email" placeholder="your@email.com" required>
-            </div>
-            <div class="form-group">
-              <label for="subject" class="mono">// Subject</label>
-              <input type="text" id="subject" name="subject" placeholder="What's this about?">
-            </div>
-            <div class="form-group">
-              <label for="message" class="mono">// Message</label>
-              <textarea id="message" name="message" rows="5" placeholder="Your message here..." required></textarea>
-            </div>
-            <button type="submit" class="btn-primary btn-full">
-              <i class="fa-solid fa-paper-plane"></i> Send Message
-            </button>
-          </form>
-        </div>
-
+        <form class="form" id="contact-form" action="https://formspree.io/f/xpqbrgvl" method="POST" novalidate>
+          <div class="field-row">
+            <label for="f-name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field-row">
+            <label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required>
+            <p class="err" id="f-email-err" hidden>Please enter a valid email so I can reply.</p>
+          </div>
+          <div class="field-row">
+            <label for="f-kind">This is about</label>
+            <select id="f-kind" name="subject">
+              <option>An internship or job</option>
+              <option>A website for my business</option>
+              <option>An IoT or hardware build</option>
+              <option>A workshop</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="field-row">
+            <label for="f-msg">Message</label>
+            <textarea id="f-msg" name="message" rows="5" required></textarea>
+          </div>
+          <button class="btn btn--ink" type="submit" id="f-submit">Send letter</button>
+          <p class="form__status mono" id="f-status" role="status"></p>
+        </form>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-
-  <!-- ==================== FOOTER ==================== -->
-  <footer class="footer">
-    <div class="footer-inner">
-      <a href="#home" class="nav-logo">
-        <span class="bracket">&lt;</span>EA<span class="bracket">/&gt;</span>
-      </a>
-      <p class="mono footer-text">Designed &amp; Built with ❤️ by Erastus Arthur</p>
-      <p class="mono footer-copy">© 2026 Erastus Arthur. All Rights Reserved.</p>
+  <footer class="foot">
+    <div class="wrap foot__row">
+      <p class="foot__name">ERASTUS ARTHUR</p>
+      <p class="mono">Designed, written and built by Erastus Arthur · Accra, 2026</p>
+      <a href="#cover" class="mono">Back to cover ↑</a>
     </div>
   </footer>
 
-  <!-- Back to top -->
-  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
-    <i class="fa-solid fa-chevron-up"></i>
-  </button>
-
-  <script src="js/script.js"></script>
+  <script src="js/main.js" defer></script>
 </body>
 </html>
